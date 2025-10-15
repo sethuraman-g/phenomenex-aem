@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/phenomenex-aem" mode="merge"/>
+    <filter root="/content/phenomenex-aem" mode="merge"/>
+    <filter root="/content/dam/phenomenex-aem" mode="merge">
+        <exclude pattern="/content/dam/phenomenex-aem(/.*)?"/>
+        <include pattern="/content/dam/phenomenex-aem/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/phenomenex-aem/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/phenomenex-aem" mode="merge"/>
+</workspaceFilter>
