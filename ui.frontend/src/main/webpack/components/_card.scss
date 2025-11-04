@@ -1,0 +1,38 @@
+.custom-card {
+    background-color: #f6f8ff;
+    box-shadow: 1px solid gray;
+    margin: 20px 0;
+    padding: 20px;
+
+    .card-content {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 25%;
+    }
+
+    .card-title {
+        font-size: 28px;
+        color: #0060a8;
+    }
+
+    .card-description {
+        font-size: 18px;
+        color: #333333;
+    }
+
+    .card-button {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #0060a8;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        margin-top: 12px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #004080;
+        }
+    }
+}

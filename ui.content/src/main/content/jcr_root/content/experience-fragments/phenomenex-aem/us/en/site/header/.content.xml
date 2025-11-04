@@ -6,6 +6,7 @@
         cq:template="/libs/cq/experience-fragments/components/experiencefragment/template"
         jcr:primaryType="cq:PageContent"
         jcr:title="Header"
-        sling:resourceType="cq/experience-fragments/components/experiencefragment"/>
+        sling:resourceType="phenomenex-aem/components/header"/>
     <master/>
 </jcr:root>
+        <!-- sling:resourceType="cq/experience-fragments/components/experiencefragment" -->

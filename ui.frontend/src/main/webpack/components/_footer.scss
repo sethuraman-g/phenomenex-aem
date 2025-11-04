@@ -1,0 +1,96 @@
+.custom-footer {
+  background-color: #002948;
+}
+
+.footer-details {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px 0;
+  display: flex;
+  gap: 100px;
+}
+
+.app-details {
+  width: 300px;
+  .footer-description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    margin: 5px 0;
+  }
+
+  .footer-button {
+    background-color: #0060a8;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 50px;
+
+    &:hover {
+      background-color: #004f80;
+    }
+  }
+}
+
+.footer-data {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.products-and-services,
+.support,
+.our-company {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  .footer-title {
+    font-size: 12px;
+    color: #9da8d0;
+  }
+
+  a {
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.social-media-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  .social-icons {
+    display: flex;
+    gap: 5px;
+
+    .footer-icon {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  .danahar-img-container {
+    display: flex;
+    justify-content: flex-end;
+    .danaher-logo {
+      width: 60px;
+      height: 60px;
+    }
+  }
+}
+
+.divider {
+  border-bottom: 1px solid #9da8d0;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
